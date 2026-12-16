@@ -1,0 +1,558 @@
+{
+  "repo": "cqi-global-specialty-coffee-quality-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "arabica_data_cleaned.parquet",
+      "rows": 1311,
+      "bytes": 114804,
+      "columns": [
+        {
+          "column": "column00",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Species",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Owner",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Country.of.Origin",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Farm.Name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Lot.Number",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Mill",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ICO.Number",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Company",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Altitude",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Region",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Producer",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Number.of.Bags",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Bag.Weight",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "In.Country.Partner",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Harvest.Year",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Grading.Date",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Owner.1",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Variety",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Processing.Method",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Aroma",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Flavor",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Aftertaste",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Acidity",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Body",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Balance",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Uniformity",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Clean.Cup",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Sweetness",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Cupper.Points",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Total.Cup.Points",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Moisture",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Category.One.Defects",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Quakers",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Color",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Category.Two.Defects",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Expiration",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Certification.Body",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Certification.Address",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Certification.Contact",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "unit_of_measurement",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "altitude_low_meters",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "altitude_high_meters",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "altitude_mean_meters",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    },
+    {
+      "file": "merged_data_cleaned.parquet",
+      "rows": 1339,
+      "bytes": 117697,
+      "columns": [
+        {
+          "column": "column00",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Species",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Owner",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Country.of.Origin",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Farm.Name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Lot.Number",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Mill",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ICO.Number",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Company",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Altitude",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Region",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Producer",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Number.of.Bags",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Bag.Weight",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "In.Country.Partner",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Harvest.Year",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Grading.Date",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Owner.1",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Variety",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Processing.Method",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Aroma",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Flavor",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Aftertaste",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Acidity",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Body",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Balance",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Uniformity",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Clean.Cup",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Sweetness",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Cupper.Points",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Total.Cup.Points",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Moisture",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Category.One.Defects",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Quakers",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Color",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Category.Two.Defects",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Expiration",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Certification.Body",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Certification.Address",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Certification.Contact",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "unit_of_measurement",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "altitude_low_meters",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "altitude_high_meters",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "altitude_mean_meters",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "robusta_data_cleaned.parquet",
+      "rows": 28,
+      "bytes": 12538,
+      "columns": [
+        {
+          "column": "column00",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Species",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Owner",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Country.of.Origin",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Farm.Name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Lot.Number",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Mill",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ICO.Number",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Company",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Altitude",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Region",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Producer",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Number.of.Bags",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Bag.Weight",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "In.Country.Partner",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Harvest.Year",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Grading.Date",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Owner.1",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Variety",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Processing.Method",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Fragrance...Aroma",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Flavor",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Aftertaste",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Salt...Acid",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Bitter...Sweet",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Mouthfeel",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Uniform.Cup",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Clean.Cup",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Balance",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Cupper.Points",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Total.Cup.Points",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Moisture",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Category.One.Defects",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Quakers",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Color",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Category.Two.Defects",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Expiration",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Certification.Body",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Certification.Address",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Certification.Contact",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "unit_of_measurement",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "altitude_low_meters",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "altitude_high_meters",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "altitude_mean_meters",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    }
+  ]
+}
